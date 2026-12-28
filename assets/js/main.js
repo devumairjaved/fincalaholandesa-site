@@ -1,37 +1,33 @@
 (function () {
   'use strict';
 
-  // Current year in footer
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 
-  // Header shadow on scroll
-  var top = document.querySelector('.topbar');
+  // Header hairline on scroll
+  var bar = document.querySelector('.topbar');
   var onScroll = function () {
-    if (top) top.classList.toggle('scrolled', window.scrollY > 10);
+    if (bar) bar.style.boxShadow = window.scrollY > 10 ? '0 8px 24px -14px rgba(28,18,13,.35)' : 'none';
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // Reveal sections as they enter the viewport
-  var targets = document.querySelectorAll('.section .container, .tile, .product, .b2b-card, .card-dark, .cert');
+  // Gentle reveal on entry
+  var targets = document.querySelectorAll('.section .container, .cat, .product, .b2b-card, .card-dark, .cert, .masonry img');
   targets.forEach(function (el) { el.classList.add('reveal'); });
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0.1 });
     targets.forEach(function (el) { io.observe(el); });
   } else {
     targets.forEach(function (el) { el.classList.add('in'); });
   }
 
-  // Mobile tab bar: highlight the section in view
+  // Tab bar: highlight the section in view
   var tabs = document.querySelectorAll('.tabbar a[href^="#"]');
-  var sections = Array.prototype.map.call(tabs, function (a) {
-    return document.querySelector(a.getAttribute('href'));
-  });
   if ('IntersectionObserver' in window) {
     var so = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
@@ -41,10 +37,10 @@
         });
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
-    sections.forEach(function (s) { if (s && s.id) so.observe(s); });
+    document.querySelectorAll('main section[id]').forEach(function (s) { so.observe(s); });
   }
 
-  // Newsletter (front-end only; wire to your email provider when ready)
+  // Newsletter: opens the mail app (no backend yet)
   var form = document.getElementById('newsletter');
   if (form) {
     form.addEventListener('submit', function (ev) {
