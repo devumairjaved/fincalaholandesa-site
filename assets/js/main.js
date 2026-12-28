@@ -4,16 +4,16 @@
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 
-  // Header hairline on scroll
-  var bar = document.querySelector('.topbar');
+  // Soft shadow on the sticky nav when scrolled
+  var nav = document.querySelector('.nav-wrap');
   var onScroll = function () {
-    if (bar) bar.style.boxShadow = window.scrollY > 10 ? '0 8px 24px -14px rgba(28,18,13,.35)' : 'none';
+    if (nav) nav.style.boxShadow = window.scrollY > 10 ? '0 10px 30px -20px rgba(31,19,13,.5)' : 'none';
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // Gentle reveal on entry
-  var targets = document.querySelectorAll('.section .container, .cat, .product, .b2b-card, .card-dark, .cert, .masonry img');
+  // Gentle fade-in on entry
+  var targets = document.querySelectorAll('.cat, .product, .equip, .svc, .b2b-dark, .cert, .masonry img, .product-mini, .promo, .story-img, .sus, .contact');
   targets.forEach(function (el) { el.classList.add('reveal'); });
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
