@@ -1,7 +1,6 @@
 # Finca La Holandesa · Homepage proposal
 
 Live homepage: https://devumairjaved.github.io/fincalaholandesa-site/
-Pitch board (desktop and phone side by side): https://devumairjaved.github.io/fincalaholandesa-site/pitch.html
 
 A static, mobile-first homepage for Finca La Holandesa, built from the client's own catalogue, photography and credentials.
 
@@ -16,7 +15,6 @@ Plain HTML, CSS and JavaScript, no build step. Fonts: Hanken Grotesk, Fraunces (
 
 ## Files
 - `index.html`: homepage
-- `pitch.html`: presentation board
 - `assets/css/site.css`, `assets/js/site.js`
 - `assets/v2/`: optimised WebP images, cut-outs and logos
 
