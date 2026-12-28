@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homepage proposal · Finca La Holandesa</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="assets/v2/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400&family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f6efe6;--peach:#f2d4b9;--espresso:#1c120c;--clay:#c1612b;--ink-2:#5c4a3e;--line:rgba(28,18,12,.12)}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--espresso);color:#f1e6da;font:400 16px/1.55 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+    .tricolor{display:flex;height:4px}.tricolor i{display:block}.tricolor i:nth-child(1){flex:2;background:#fcd116}.tricolor i:nth-child(2){flex:1;background:#003893}.tricolor i:nth-child(3){flex:1;background:#ce1126}
+    header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 40px}
+    .who{display:flex;align-items:center;gap:14px}
+    .who img{width:52px;height:52px}
+    .who b{display:block;font-weight:800;font-size:18px;letter-spacing:-.02em;color:#fff}
+    .who small,.mono{font:500 11px/1.3 "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:#a8968a}
+    .open{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;border-radius:999px;background:var(--peach);color:var(--espresso);font-weight:700;text-decoration:none}
+    h1{margin:0 40px;font-weight:800;font-size:clamp(2.4rem,5vw,4.4rem);letter-spacing:-.05em;line-height:1;color:#fff}
+    h1 em{font-family:Fraunces,serif;font-style:italic;font-weight:400;color:#e8a679;letter-spacing:-.02em}
+    .stage{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;padding:40px}
+    .browser{border-radius:18px;overflow:hidden;background:#2a1d15;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+    .bar{display:flex;align-items:center;gap:8px;height:40px;padding:0 16px;background:#2a1d15}
+    .bar i{width:11px;height:11px;border-radius:50%;background:#5a4436}
+    .bar span{margin-left:14px;font:500 11px "JetBrains Mono",monospace;color:#a8968a}
+    .viewport{position:relative;width:100%;overflow:hidden;background:var(--paper)}
+    .viewport iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;background:var(--paper)}
+    .phone{width:300px;padding:12px;border-radius:46px;background:#0d0805;box-shadow:0 40px 80px -30px rgba(0,0,0,.8),inset 0 0 0 2px #3a2a20}
+    .phone .viewport{border-radius:36px;aspect-ratio:390/844}
+    .notes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:0 40px 56px}
+    .note{padding:24px;border-radius:22px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+    .note h3{margin:10px 0 8px;font-size:19px;letter-spacing:-.02em;color:#fff}
+    .note p{margin:0;color:#cdbcab;font-size:15px}
+    @media (max-width:1000px){.stage{grid-template-columns:1fr}.phone{margin:0 auto}.notes{grid-template-columns:1fr}header,h1{margin-inline:0}header{padding:24px 20px}h1{padding:0 20px}.stage,.notes{padding-inline:20px}}
+  </style>
+</head>
+<body>
+  <div class="tricolor" aria-hidden="true"><i></i><i></i><i></i></div>
+  <header>
+    <div class="who">
+      <img src="assets/v2/logo.webp" alt="" width="52" height="52">
+      <div><b>Finca La Holandesa</b><small>Homepage proposal · December 2026</small></div>
+    </div>
+    <a class="open" href="index.html" target="_blank" rel="noopener">Open the live homepage →</a>
+  </header>
+  <h1>From our finca <em>to your cup.</em></h1>
+
+  <section class="stage">
+    <div class="browser">
+      <div class="bar"><i></i><i></i><i></i><span>fincalaholandesa.com</span></div>
+      <div class="viewport" data-w="1440" data-h="900"><iframe src="index.html" title="Homepage on desktop" loading="lazy"></iframe></div>
+    </div>
+    <div class="phone">
+      <div class="viewport" data-w="390" data-h="844"><iframe src="index.html" title="Homepage on a phone" loading="lazy"></iframe></div>
+    </div>
+  </section>
+
+  <section class="notes">
+    <div class="note"><span class="mono">01 · Proof, not promises</span><h3>Their real credentials up front</h3><p>The Global Coffee Awards 2025 National Winner seal, SCA scores of 84 and 86.75, CQI Q Graders, Jaguar Friendly and Paisaje Cultural Cafetero, all from their own records.</p></div>
+    <div class="note"><span class="mono">02 · Legacy and locality</span><h3>A Colombian farm with a Dutch name</h3><p>The windmill seal, the two flags flying over El Manzanillo, four generations of growers, and the Colombian flag as a quiet accent: a tricolour rule and pastel tiles.</p></div>
+    <div class="note"><span class="mono">03 · Built to sell</span><h3>Coffee and gear, one tap from checkout</h3><p>Their live catalogue with real prices, filters and buy links into the existing shop. On phones: a bottom tab bar and swipeable product rails that feel like an app.</p></div>
+  </section>
+
+  <script>
+    (function(){
+      function fit(){
+        document.querySelectorAll('.viewport').forEach(function(v){
+          var w=+v.dataset.w,h=+v.dataset.h,f=v.querySelector('iframe');
+          var s=v.clientWidth/w;
+          if(!v.closest('.phone')) v.style.height=Math.round(h*s)+'px';
+          f.style.width=w+'px'; f.style.height=h+'px'; f.style.transform='scale('+s+')';
+        });
+      }
+      window.addEventListener('resize',fit); fit();
+    })();
+  </script>
+</body>
+</html>
