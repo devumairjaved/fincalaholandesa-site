@@ -13,7 +13,7 @@
   onScroll();
 
   // Gentle fade-in on entry
-  var targets = document.querySelectorAll('.cat, .product, .equip, .svc, .b2b-dark, .cert, .masonry img, .product-mini, .promo, .story-img, .sus, .contact');
+  var targets = document.querySelectorAll('.tile, .photo-tile, .cert, .masonry img, .product-mini, .promo, .story-img, .sus, .contact, .b2b');
   targets.forEach(function (el) { el.classList.add('reveal'); });
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {

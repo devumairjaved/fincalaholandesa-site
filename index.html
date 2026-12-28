@@ -19,13 +19,13 @@
 <body>
 
 <div class="announce">
-  <span>Free shipping over €70</span><i aria-hidden="true">✦</i><span>Roasted in Colombia &amp; Utrecht</span><i aria-hidden="true">✦</i><span>Farm visits by reservation</span>
+  <span>Free shipping over €70</span><i aria-hidden="true"></i><span>Roasted in Colombia &amp; Utrecht</span><i aria-hidden="true"></i><span>Farm visits by reservation</span>
 </div>
 
 <header class="nav-wrap">
   <div class="nav container">
     <a href="#top" class="brand" aria-label="Finca La Holandesa home">
-      <img src="assets/logo/flh-logo.png" alt="" width="40" height="40">
+      <img src="assets/logo/flh-logo.png" alt="" width="42" height="42">
       <span>Finca La Holandesa</span>
     </a>
     <nav class="pills" aria-label="Primary">
@@ -38,32 +38,57 @@
     </nav>
     <a href="https://wa.me/31612737080" class="btn btn-dark btn-small" target="_blank" rel="noopener">WhatsApp</a>
   </div>
+  <div class="flag-bar" aria-hidden="true"><span class="y"></span><span class="b"></span><span class="r"></span></div>
 </header>
 
 <main id="top">
 
-  <!-- BENTO HERO -->
+  <!-- HERO: bento card with cut-out bags, scattered beans and the heritage seal -->
   <section class="hero container">
     <div class="bento">
       <div class="card card-peach hero-main">
-        <div class="pill-tag">Encanto · Washed Castillo · 1,850 m</div>
-        <h1>Coffee worth <span class="ser">slowing down</span> for.</h1>
-        <p class="lead">Family-grown specialty coffee from Santa Rosa de Cabal, at 1,900 m. Small lots, traceable farms and roasted with care.</p>
-        <div class="cta-row">
-          <a href="#products" class="btn btn-dark">Shop coffee <span class="arrow" aria-hidden="true">→</span></a>
-          <a href="#contact" class="link">Book a farm visit</a>
+        <div class="hero-copy">
+          <span class="tag">Encanto · Washed Castillo · 1,850 m</span>
+          <h1>Coffee worth <span class="ser">slowing down</span> for.</h1>
+          <p class="lead">Family-grown specialty coffee from Santa Rosa de Cabal, at 1,900 m. Small lots, traceable farms and roasted with care.</p>
+          <div class="cta-row">
+            <a href="#products" class="btn btn-dark">Shop coffee <span class="arrow" aria-hidden="true">→</span></a>
+            <a href="#contact" class="link">Book a farm visit</a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>1,900 m</dt><dd>Altitude</dd></div>
+            <div><dt>4</dt><dd>Generations</dd></div>
+            <div><dt>SCA 85+</dt><dd>Quality</dd></div>
+          </dl>
         </div>
-        <div class="hero-stats">
-          <div><strong>1,900 m</strong><span>Altitude</span></div>
-          <div><strong>4</strong><span>Generations</span></div>
-          <div><strong>SCA 85+</strong><span>Quality</span></div>
+
+        <div class="hero-visual" aria-hidden="false">
+          <div class="seal"><img src="assets/logo/flh-logo.png" alt="Finca La Holandesa seal" width="300" height="300"></div>
+          <svg class="beans" viewBox="0 0 400 80" aria-hidden="true">
+            <defs>
+              <radialGradient id="bg" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#8a5532"/><stop offset="1" stop-color="#2d1a10"/></radialGradient>
+            </defs>
+            <g fill="url(#bg)">
+              <ellipse cx="30" cy="60" rx="20" ry="13" transform="rotate(-18 30 60)"/>
+              <ellipse cx="78" cy="48" rx="20" ry="13" transform="rotate(12 78 48)"/>
+              <ellipse cx="128" cy="64" rx="20" ry="13" transform="rotate(-6 128 64)"/>
+              <ellipse cx="176" cy="44" rx="20" ry="13" transform="rotate(22 176 44)"/>
+              <ellipse cx="226" cy="62" rx="20" ry="13" transform="rotate(-14 226 62)"/>
+              <ellipse cx="274" cy="46" rx="20" ry="13" transform="rotate(8 274 46)"/>
+              <ellipse cx="322" cy="64" rx="20" ry="13" transform="rotate(-20 322 64)"/>
+              <ellipse cx="368" cy="50" rx="20" ry="13" transform="rotate(14 368 50)"/>
+            </g>
+            <g stroke="#1f130d" stroke-opacity=".5" stroke-width="2" fill="none">
+              <path d="M22 56 q8 6 16 0"/><path d="M70 44 q8 6 16 0"/><path d="M120 60 q8 6 16 0"/><path d="M168 40 q8 6 16 0"/><path d="M218 58 q8 6 16 0"/><path d="M266 42 q8 6 16 0"/><path d="M314 60 q8 6 16 0"/><path d="M360 46 q8 6 16 0"/>
+            </g>
+          </svg>
+          <img class="bag bag-back" src="assets/img/cut/encanto-cut.webp" alt="Encanto 250 g coffee bag" width="760" height="678" fetchpriority="high">
         </div>
-        <img class="hero-bag" src="assets/img/farm-4.jpg" alt="Encanto 250 g coffee bags" width="1024" height="768" fetchpriority="high">
       </div>
 
       <a href="#products" class="card card-light product-mini">
-        <span class="pill-tag pill-small">Featured</span>
-        <img src="assets/img/farm-5.jpg" alt="Glasir yellow honey coffee bags" width="1024" height="768">
+        <span class="tag tag-small">Featured</span>
+        <div class="media"><img src="assets/img/cut/glasir-cut.webp" alt="Glasir yellow honey coffee bag" width="760" height="731" loading="lazy"></div>
         <div class="row">
           <div><h3>Glasir</h3><p>Yellow honey · Colombia</p></div>
           <span class="price">€15</span>
@@ -82,20 +107,20 @@
   <!-- TICKER -->
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track">
-      <span>Single origin <em>from Colombia</em></span><i>●</i>
-      <span>Farm visits <em>at 1,900 m</em></span><i>●</i>
-      <span>Cupping <em>sessions</em></span><i>●</i>
-      <span>White-label <em>roasting</em></span><i>●</i>
-      <span>Brewing <em>equipment</em></span><i>●</i>
-      <span>Single origin <em>from Colombia</em></span><i>●</i>
-      <span>Farm visits <em>at 1,900 m</em></span><i>●</i>
-      <span>Cupping <em>sessions</em></span><i>●</i>
-      <span>White-label <em>roasting</em></span><i>●</i>
-      <span>Brewing <em>equipment</em></span><i>●</i>
+      <span>Single origin <em>from Colombia</em></span><i class="dot"></i>
+      <span>Farm visits <em>at 1,900 m</em></span><i class="dot"></i>
+      <span>Cupping <em>sessions</em></span><i class="dot"></i>
+      <span>White-label <em>roasting</em></span><i class="dot"></i>
+      <span>Brewing <em>equipment</em></span><i class="dot"></i>
+      <span>Single origin <em>from Colombia</em></span><i class="dot"></i>
+      <span>Farm visits <em>at 1,900 m</em></span><i class="dot"></i>
+      <span>Cupping <em>sessions</em></span><i class="dot"></i>
+      <span>White-label <em>roasting</em></span><i class="dot"></i>
+      <span>Brewing <em>equipment</em></span><i class="dot"></i>
     </div>
   </div>
 
-  <!-- SHOP BY CATEGORY: coffee, green, equipment -->
+  <!-- SHOP BY CATEGORY: full-bleed photo tiles -->
   <section class="section container" id="shop">
     <div class="sec-head">
       <div>
@@ -105,17 +130,17 @@
       <p class="sec-note">From bright pour-overs to bold espresso. Start with our coffee, or equip your brew bar with artisanal tools from the farm.</p>
     </div>
     <div class="cat-grid">
-      <a href="#products" class="cat">
-        <div class="cat-img"><img src="assets/img/beans-hero.jpg" alt="Roasted coffee packaging on beans" loading="lazy" width="2560" height="1796"></div>
-        <div class="cat-meta"><span class="cat-no">01</span><h3>Roasted coffee</h3><p>From our farm in Colombia and the Netherlands.</p></div>
+      <a href="#products" class="photo-tile">
+        <img src="assets/img/beans-hero.jpg" alt="Roasted coffee packaging on beans" loading="lazy" width="2560" height="1796">
+        <div class="photo-label"><span class="ser">Roasted</span><span class="round" aria-hidden="true">↗</span></div>
       </a>
-      <a href="#b2b" class="cat">
-        <div class="cat-img"><img src="assets/img/farm-1.jpg" alt="Coffee plantation in Risaralda" loading="lazy" width="2212" height="1659"></div>
-        <div class="cat-meta"><span class="cat-no">02</span><h3>Green coffee</h3><p>Direct-trade lots for roasters and importers.</p></div>
+      <a href="#b2b" class="photo-tile">
+        <img src="assets/img/farm-1.jpg" alt="Coffee plantation in Risaralda" loading="lazy" width="2212" height="1659">
+        <div class="photo-label"><span class="ser">Green</span><span class="round" aria-hidden="true">↗</span></div>
       </a>
-      <a href="#equipment" class="cat">
-        <div class="cat-img"><img src="assets/img/farm-2.jpg" alt="Finca La Holandesa booth with equipment and artisanal products" loading="lazy" width="1600" height="1200"></div>
-        <div class="cat-meta"><span class="cat-no">03</span><h3>Equipment &amp; artisan</h3><p>Brewing equipment, farm tools and crafted products.</p></div>
+      <a href="#equipment" class="photo-tile">
+        <img src="assets/img/farm-2.jpg" alt="Finca La Holandesa booth with equipment and artisanal products" loading="lazy" width="1600" height="1200">
+        <div class="photo-label"><span class="ser">Equipment</span><span class="round" aria-hidden="true">↗</span></div>
       </a>
     </div>
   </section>
@@ -129,28 +154,28 @@
       </div>
       <a href="mailto:sales@fincalaholandesa.com" class="link">Wholesale &amp; green coffee →</a>
     </div>
-    <div class="product-grid">
-      <article class="product card">
-        <div class="product-img"><img src="assets/img/farm-4.jpg" alt="Encanto coffee bags" loading="lazy" width="1024" height="768"></div>
-        <div class="product-body">
-          <span class="pill-tag pill-small">Washed · Castillo · 1,850 m</span>
+    <div class="grid-2">
+      <article class="card tile product">
+        <div class="media"><img src="assets/img/cut/encanto-cut.webp" alt="Encanto coffee bags" loading="lazy" width="760" height="678"></div>
+        <div class="body">
+          <span class="tag tag-small">Washed · Castillo · 1,850 m</span>
           <h3>Encanto</h3>
-          <p>Slow-matured fruit and sun-dried beans. Exotic flavours, exclusive aromas. 100% Arabica.</p>
-          <div class="product-foot">
+          <p>Slow-matured fruit and sun-dried beans with exotic flavours and exclusive aromas. 100% Arabica.</p>
+          <div class="foot">
             <span class="price">€11,00</span>
-            <a class="btn btn-dark btn-small" href="mailto:sales@fincalaholandesa.com?subject=Encanto%20250g">Enquire</a>
+            <a class="round-btn" href="mailto:sales@fincalaholandesa.com?subject=Encanto%20250g" aria-label="Enquire about Encanto">+</a>
           </div>
         </div>
       </article>
-      <article class="product card">
-        <div class="product-img"><img src="assets/img/farm-5.jpg" alt="Glasir yellow honey coffee bags" loading="lazy" width="1024" height="768"></div>
-        <div class="product-body">
-          <span class="pill-tag pill-small">Yellow honey · Bourbon Castillo</span>
+      <article class="card tile product">
+        <div class="media"><img src="assets/img/cut/glasir-cut.webp" alt="Glasir yellow honey coffee bags" loading="lazy" width="760" height="731"></div>
+        <div class="body">
+          <span class="tag tag-small">Yellow honey · Bourbon Castillo</span>
           <h3>Glasir</h3>
           <p>A honey-processed speciality with a sweet, juicy profile and red-fruit notes. Bright for filter and espresso.</p>
-          <div class="product-foot">
+          <div class="foot">
             <span class="price">€15,00</span>
-            <a class="btn btn-dark btn-small" href="mailto:sales@fincalaholandesa.com?subject=Glasir%20250g">Enquire</a>
+            <a class="round-btn" href="mailto:sales@fincalaholandesa.com?subject=Glasir%20250g" aria-label="Enquire about Glasir">+</a>
           </div>
         </div>
       </article>
@@ -167,24 +192,21 @@
       </div>
       <p class="sec-note">Coffee preparation equipment, agricultural tools and artisanal products, selected from the farm and our partners.</p>
     </div>
-    <div class="equip-grid">
-      <article class="card equip">
-        <span class="cat-no">E1</span>
-        <h3>Brewing equipment</h3>
-        <p>Pour-over, filter and espresso tools for home and café.</p>
-        <a href="mailto:sales@fincalaholandesa.com?subject=Brewing%20equipment" class="link">Enquire →</a>
+    <div class="grid-3">
+      <article class="card tile">
+        <div class="media num"><span class="ser">E1</span></div>
+        <div class="body"><h3>Brewing equipment</h3><p>Pour-over, filter and espresso tools for home and café.</p>
+          <div class="foot"><a class="link" href="mailto:sales@fincalaholandesa.com?subject=Brewing%20equipment">Enquire →</a></div></div>
       </article>
-      <article class="card equip">
-        <span class="cat-no">E2</span>
-        <h3>Farm tools</h3>
-        <p>Agricultural tools used on our own coffee farm.</p>
-        <a href="mailto:sales@fincalaholandesa.com?subject=Farm%20tools" class="link">Enquire →</a>
+      <article class="card tile">
+        <div class="media num"><span class="ser">E2</span></div>
+        <div class="body"><h3>Farm tools</h3><p>Agricultural tools used on our own coffee farm.</p>
+          <div class="foot"><a class="link" href="mailto:sales@fincalaholandesa.com?subject=Farm%20tools">Enquire →</a></div></div>
       </article>
-      <article class="card equip">
-        <span class="cat-no">E3</span>
-        <h3>Artisan products</h3>
-        <p>Crafted goods and cascara-based products from our by-products.</p>
-        <a href="mailto:sales@fincalaholandesa.com?subject=Artisan%20products" class="link">Enquire →</a>
+      <article class="card tile">
+        <div class="media num"><span class="ser">E3</span></div>
+        <div class="body"><h3>Artisan products</h3><p>Crafted goods and cascara-based products from our by-products.</p>
+          <div class="foot"><a class="link" href="mailto:sales@fincalaholandesa.com?subject=Artisan%20products">Enquire →</a></div></div>
       </article>
     </div>
   </section>
@@ -197,25 +219,25 @@
         <h2>From origin to <span class="ser">roastery.</span></h2>
       </div>
     </div>
-    <div class="svc-grid">
-      <article class="card svc"><span class="cat-no">01</span><h3>Roasting</h3><p>Probat 5 kg roasting in Colombia. Quality-control roasting in the Netherlands on Aillio Bullet and Café Nano.</p></article>
-      <article class="card svc"><span class="cat-no">02</span><h3>Cupping &amp; experiences</h3><p>Guided cuppings across Colombia, Panamá, Guatemala and Cabo Verde, with micro-roasting on the spot.</p></article>
-      <article class="card svc"><span class="cat-no">03</span><h3>Sourcing &amp; consultancy</h3><p>Direct-trade sourcing by flavour and process, with full traceability and sample roasting.</p></article>
-      <article class="card svc"><span class="cat-no">04</span><h3>Farm visits</h3><p>Walk the fields, pick cherries and taste fresh brews on site. Stay at Takuras, near the Termales.</p></article>
+    <div class="grid-4">
+      <article class="card tile"><div class="media num"><span class="ser">01</span></div><div class="body"><h3>Roasting</h3><p>Probat 5 kg roasting in Colombia. Quality-control roasting in the Netherlands on Aillio Bullet and Café Nano.</p></div></article>
+      <article class="card tile"><div class="media num"><span class="ser">02</span></div><div class="body"><h3>Cupping &amp; experiences</h3><p>Guided cuppings across Colombia, Panamá, Guatemala and Cabo Verde, with micro-roasting on the spot.</p></div></article>
+      <article class="card tile"><div class="media num"><span class="ser">03</span></div><div class="body"><h3>Sourcing &amp; consultancy</h3><p>Direct-trade sourcing by flavour and process, with full traceability and sample roasting.</p></div></article>
+      <article class="card tile"><div class="media num"><span class="ser">04</span></div><div class="body"><h3>Farm visits</h3><p>Walk the fields, pick cherries and taste fresh brews on site. Stay at Takuras, near the Termales.</p></div></article>
     </div>
   </section>
 
   <!-- B2B -->
   <section class="section container" id="b2b">
-    <div class="b2b-dark card card-dark">
+    <div class="card card-dark b2b">
       <div class="b2b-head">
         <p class="eyebrow-light">Business to business</p>
         <h2>Serving businesses, <span class="ser">brewing connections.</span></h2>
       </div>
-      <div class="b2b-grid">
-        <div><h3>Horeca &amp; cafés</h3><p>Specialty Colombian coffee for restaurants, cafés and bars across Europe, in CURTEC® barrels of 5–20 kg.</p></div>
-        <div><h3>White-label roasting</h3><p>Coffees matched to your brand: sourcing, flavour profiling, roasting and packaging in recyclable bags.</p></div>
-        <div><h3>Sale-or-return</h3><p>Stock our coffees risk-free. Pay only for what you sell and return unsold stock.</p></div>
+      <div class="grid-3 b2b-grid">
+        <div class="card tile tile-dark"><div class="body"><h3>Horeca &amp; cafés</h3><p>Specialty Colombian coffee for restaurants, cafés and bars across Europe, in CURTEC® barrels of 5–20 kg.</p></div></div>
+        <div class="card tile tile-dark"><div class="body"><h3>White-label roasting</h3><p>Coffees matched to your brand: sourcing, flavour profiling, roasting and packaging in recyclable bags.</p></div></div>
+        <div class="card tile tile-dark"><div class="body"><h3>Sale-or-return</h3><p>Stock our coffees risk-free. Pay only for what you sell and return unsold stock.</p></div></div>
       </div>
       <a href="mailto:sales@fincalaholandesa.com" class="btn btn-peach">Request a quote <span class="arrow" aria-hidden="true">→</span></a>
     </div>
@@ -224,9 +246,9 @@
   <!-- STORY -->
   <section class="section container" id="about">
     <div class="story">
-      <div class="card story-img"><img src="assets/img/farm-3.jpg" alt="Hillside coffee farms near Santa Rosa de Cabal" loading="lazy" width="1024" height="473"></div>
+      <div class="card tile story-img"><div class="media"><img src="assets/img/farm-3.jpg" alt="Hillside coffee farms near Santa Rosa de Cabal" loading="lazy" width="1024" height="473"></div></div>
       <div class="story-text">
-        <p class="eyebrow">Our story</p>
+        <p class="eyebrow">Our story · Est. family farm</p>
         <h2>A family-run coffee business, <span class="ser">rooted in Santa Rosa de Cabal.</span></h2>
         <p>Finca La Holandesa was founded by <strong>Carolina</strong>, a third-generation Colombian coffee farmer. Her mother, <strong>Luz Nidia</strong>, is a fourth-generation grower, and her brother, <strong>Dany Javier</strong>, runs production and processing.</p>
         <p>We bring the finest Colombian coffee from our family and partner farms to customers worldwide, with distribution in Utrecht.</p>
@@ -237,13 +259,13 @@
 
   <!-- SUSTAINABILITY -->
   <section class="section container">
-    <div class="sus card card-peach">
+    <div class="card card-peach sus">
       <div>
         <p class="eyebrow">Better planet, better coffee</p>
         <h2>A self-sufficient farm with a <span class="ser">living ecosystem.</span></h2>
         <p>We limit and reuse water, make our own fertilisers, and keep sloths, toucans, goats and free-roaming chickens on the farm. Coffee by-products get a second life in teas, chocolates and biopolymer prototypes.</p>
       </div>
-      <img src="assets/img/farm-1.jpg" alt="Finca La Holandesa coffee plantation aerial view" loading="lazy" width="2212" height="1659">
+      <div class="media"><img src="assets/img/farm-1.jpg" alt="Finca La Holandesa coffee plantation aerial view" loading="lazy" width="2212" height="1659"></div>
     </div>
   </section>
 
@@ -254,10 +276,10 @@
       <h2>Certified <span class="ser">expertise.</span></h2>
     </div>
     <div class="cert-grid">
-      <div class="cert cert-wide"><img src="assets/logo/sca-official.webp" alt="Specialty Coffee Association (SCA) logo" loading="lazy"></div>
-      <div class="cert"><img src="assets/logo/cqi-official.svg" alt="Coffee Quality Institute (CQI) logo" loading="lazy"></div>
-      <div class="cert"><img src="assets/logo/procat.png" alt="Procat logo" loading="lazy"></div>
-      <div class="cert cert-wide"><img src="assets/logo/pcc-logo.jpeg" alt="PCC logo" loading="lazy"></div>
+      <div class="card tile cert cert-wide"><img src="assets/logo/sca-official.webp" alt="Specialty Coffee Association (SCA) logo" loading="lazy"></div>
+      <div class="card tile cert"><img src="assets/logo/cqi-official.svg" alt="Coffee Quality Institute (CQI) logo" loading="lazy"></div>
+      <div class="card tile cert"><img src="assets/logo/procat.png" alt="Procat logo" loading="lazy"></div>
+      <div class="card tile cert cert-wide"><img src="assets/logo/pcc-logo.jpeg" alt="PCC logo" loading="lazy"></div>
     </div>
     <p class="sub">Members of the SCA, certified Arabica Q Graders, and a team with an Agriculture master's and a process-engineering degree.</p>
   </section>
@@ -283,7 +305,7 @@
 
   <!-- CONTACT -->
   <section class="section container" id="contact">
-    <div class="contact card card-dark">
+    <div class="card card-dark contact">
       <div>
         <p class="eyebrow-light">Let's talk coffee</p>
         <h2>Good coffee starts with <span class="ser">good connections.</span></h2>
@@ -299,7 +321,7 @@
           <a href="https://www.instagram.com/fincalaholandesa/" class="btn btn-ghost-light" target="_blank" rel="noopener">Instagram</a>
         </div>
       </div>
-      <form class="newsletter" id="newsletter" aria-labelledby="nl-title">
+      <form class="card newsletter" id="newsletter" aria-labelledby="nl-title">
         <h3 id="nl-title">Coffee stories, <span class="ser">straight to your inbox.</span></h3>
         <p>Colombian coffee stories, new arrivals and farm news.</p>
         <label for="nl-email" class="sr-only">Email</label>
